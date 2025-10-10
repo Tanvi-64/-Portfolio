@@ -1,0 +1,601 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: -apple-system, sans-serif;
+}
+
+:root {
+    --bg-color: #fff;
+    --snd-bg-color: #d5fdf9;
+    --text-color: #000;
+    --main-color: #007f73;
+}
+
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+/* Header Section Code */
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 5%;
+    background: var(--main-color);
+    backdrop-filter: blur(10px);
+    transition: all 0.5s ease;
+}
+.logo{
+    font-size:3rem;
+    color:var(--bg-color);
+    font-weight:700;
+    cursor:pointer;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    transform:scale(1.07);
+}
+
+.navbar a {
+    font-size: 1.9rem;
+    color: var(--bg-color);
+    margin-left: 4rem;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--text-color);
+    
+}
+
+#menu-icon{
+    font-size:3.6rem;
+    color:var(--bg-color);
+    cursor:pointer;
+    display:none;
+}
+/* home section code */
+.home{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+.home-img img{
+    width:25vw;
+    border-radius:50%;
+    box-shadow:0 0 25px var(--main-color);
+    cursor:pointer;
+    animation: floatImage 4s ease-in-out infinite;
+    transition: 0.4s ease;
+}
+.home-img img:hover{
+    box-shadow: 0 0 25px var(--main-color),
+                0 0 35px var(--main-color),
+                0 0 45px var(--main-color),
+                
+}
+
+@keyframes floatImage {
+    0%{
+        transform:translateY(0);
+    }
+     50%{
+        transform:translateY(-2.4rem);
+    }
+     100%{
+        transform:translateY(0);
+    }
+    
+}
+
+.home-content{
+    margin-left:7rem;
+}
+.home-content h3{
+    font-size:3.7rem;
+    font-weight:700;
+}
+.home-content h3:nth-of-type(2){
+    margin-bottom:2rem;
+}
+span{
+    color:var(--main-color);
+}
+.home-content h1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.home-content p{
+    font-size: 1.6rem;
+}
+.social-media a{
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 42px;
+      height:42px;
+      background:transparent;
+      border: 0.2rem solid var(--main-color);
+      border-radius: 50%;
+      font-size: 2rem;
+      color: var(--main-color);
+      margin: 3rem 1.5rem 3rem 0;
+      transition: 0.3s ease;
+}
+.social-media a:hover{
+    transform:scale(1.2) translateY(-10px);
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 25px var(--main-color);
+
+}
+
+.btn{
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    border-radius: 4rem;
+    box-shadow: none;
+    font-size: 1.6rem;
+    color:var(--bg-color);
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.btn:hover{
+    box-shadow: 0 0 1.6rem var(--main-color);
+}
+/* about section */
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:2rem;
+    background: var(--snd-bg-color);
+}
+.about-img img{
+    width:25vw;
+    border:2px solid var(--main-color);
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    cursor:pointer;
+    transition:0.4s ease;
+
+}
+.about-img img:hover{
+      box-shadow: 0 0 25px var(--main-color),
+                0 0 35px var(--main-color),
+                0 0 45px var(--main-color),
+}
+.heading{
+    font-size: 6rem;
+    text-align: center;
+}
+.about-content{
+    padding: 0 4rem;
+}
+.about-content h2{
+    text-align: left;
+    line-height: 1.2;
+}
+.about-content h3{
+    font-size: 3rem;
+}
+.about-content p{
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+.location {
+    display: block; /* ensures it's on a new line */
+    margin-top: 0.5rem;
+    font-size: 1.6rem;
+    color: #333;
+}
+/* service section code */
+.service h2{
+    margin-bottom:1rem;
+    margin-top: 0.3rem;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /*  This makes all boxes equal height */
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.services-container .services-box {
+    flex:  1 1 calc((100% - (2 * 2rem)) / 3); 
+    background: var(--snd-bg-color);
+    padding: 6rem 2rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: 0.3rem solid var(--bg-color);
+    transition: 0.3s ease;
+  box-shadow: 0 4px 12px var(--main-color);
+
+
+}
+.services-container .services-box:hover{
+    border-color: var(--main-color);
+    transform: scale(1.02);
+}
+.services-box i{
+    font-size: 7rem;
+    color:var(--main-color);
+}
+.services-box h3{
+    font-size: 2.6rem;
+}
+.services-box p{
+    font-size: 1.6rem;
+    margin: 1rem 0 3rem;
+}
+/* project section */
+.projects {
+  padding: 50px 20px;
+  background-color: var(--snd-bg-color); 
+  text-align: center;
+}
+
+.projects.heading {
+    text-align: center;
+    font-size: 4.5rem;
+    margin-bottom: 5rem;
+    font-weight: bold;
+
+   
+}
+.heading {
+    margin-top: 1rem;      /* Space above the heading (reduce this to move it up) */
+    margin-bottom: 3rem;   /* Space below the heading (increase this for spacing from cards) */
+}
+
+.heading span {
+    color: var(--main-color); /* same green/teal color as “Services” */
+}
+
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7rem;
+}
+
+.project-items {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 400px;
+  height: 550px;
+  box-shadow: 0 4px 12px var(--main-color);
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.project-items:hover {
+  border-color: var(--main-color);
+  transform: scale(1.02);
+}
+
+.project-items img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 2rem;
+  margin-top: 1.5rem;
+  border: 4px solid var(--main-color);
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.6);
+}
+
+.project-items h2 {
+  font-size: 2.7rem;
+  color: var(--text-color);
+  margin-bottom: 2rem;
+}
+
+.project-items ul {
+  list-style-type:none;
+  padding: 0;
+}
+.project-items p{
+    font-size:2rem;
+}
+
+.project-items ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1.8rem;
+  color: var(--text-color);
+}
+.project-items ul {
+  list-style-type: disc; /* ✅ Restores bullets */
+  padding-left: 20px;    /* ✅ Adds spacing so bullets are not stuck to the border */
+  text-align: left;
+        /* Optional: aligns text better */
+}
+/* conact section */
+
+.contact{
+    background: var(--bg-color);
+    margin-left: 15%;
+}
+.contact h2{
+    margin-bottom:3rem;
+    color:var(--main-color);
+
+}
+.contact .heading{
+    text-align:center;
+    margin-right: 30%;
+}
+.internship-item h3{
+      text-align: center;
+      font-size: 25px;
+}
+.internship-item p{
+      text-align: center;
+      font-size:20px;
+      margin-top: 25px;
+}
+.internship-content{
+   text-align: center;
+   margin-top: 10%;
+   margin-right: 29%;
+   word-spacing: 3px;
+   line-height: 20px;
+   
+}
+.additional{
+  padding: 50px 20px;
+  background-color:  var(--snd-bg-color); 
+  text-align: center;
+}
+.additional-item h3{
+    text-align: center;
+      font-size: 25px;
+      margin-top: 18px;
+}
+/* .additional-item {
+    text-align: center; 
+}
+
+.additional-item ul {
+    display: inline-block;     
+    list-style-position: inside;
+    padding: 0;                  
+    margin-top: 18px;
+    font-size: 22px;
+} */
+ .additional-item {
+    text-align: center; /* center the whole list block */
+}
+
+.additional-item ul {
+    display: inline-block;  /* shrink to content */
+    padding: 0;             /* remove default padding */
+    margin-top: 18px;
+    font-size: 22px;
+    list-style: none;       /* remove default bullets */
+}
+
+.additional-item ul li {
+    display: flex;              /* align bullet and text horizontally */
+    align-items: center;        /* vertical alignment */
+    justify-content: center;    /* horizontal centering */
+    position: relative;
+    margin: 5px 0;              /* spacing between items */
+}
+
+/* Add custom bullet */
+.additional-item ul li::before {
+    content: "•";          /* bullet symbol */
+    color: black;          /* bullet color */
+    font-size: 24px;       /* size of bullet */
+    margin-right: 8px;     /* space between bullet and text */
+}
+
+
+
+
+
+
+
+
+
+
+/* footer section */
+.footer{
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: var(--bg-color);
+}
+.footer .social{
+    text-align: center;
+    padding-bottom: 25px;
+    color: var(--main-color);
+  
+}
+.footer .social a{
+    font-size: 25px;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
+    transition: 0.3s ease;
+}
+.footer .social a:hover{
+      transform:scale(1.2) translateY(-10px);
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 25px var(--main-color);
+}
+.footer p{
+    margin-bottom: 20px;
+}
+.footer .copyright{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--text-color);
+}
+/* Responsive design code */
+@media (max-width:1200px){
+    html{
+        font-size: 55%;
+    }
+}
+@media (max-width:991px){
+    .header{
+        padding:2rem 3%;
+    }
+    section{
+        padding:10rem 3%;
+    }
+    .service {
+        padding:7rem;
+    }
+    .projects .wrapper{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .contact form .input-box input{
+        width:100%;
+    }
+    .footer{
+        padding:2rem 3%;
+    }
+}
+@media (max-width:991px){
+    #menu-icon{
+        display:block;
+    }
+    .navbar{
+        position:absolute;
+        top: 100%;
+        right: -100%;
+        width: 255px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--main-color);
+        transition:all 0.5sec ease;
+        backdrop-filter: blur(10px);
+
+    }
+    .navbar a{
+       display:block;
+       padding: 17px;
+       font-size: 22px;       
+    }
+    .navbar.active{
+        right:0;
+    }
+    .home{
+        flex-direction: column;
+    }
+    .home-content h3{
+        font-size: 2.6rem;
+    }
+    .home-content h1{
+        font-size: 5rem;
+    }
+    .home-content{
+        order: 2;
+        margin-left: 1rem;
+    }
+    .home-img img{
+        width:70vw;
+        margin-top: 4rem;
+    }
+    .about{
+        flex-direction: column-reverse;
+    }
+    .about-img img{
+        width:70vw;
+        margin-top: 4rem;
+    }
+    .services h2{
+        margin-bottom: 3rem;
+    }
+
+}
+@media(max-width:617px){
+    .home-img img{
+        width:70vw;
+        margin-top: 8rem;
+    }
+    .about-img img{
+        width:70vw;
+        margin-top: 4rem;
+    }
+}
+@media(max-width:617px){
+    html{
+        font-size: 50%;
+    }
+}
+
+
+/* === ENHANCED SCROLL ANIMATION EFFECT === */
+.animate {
+  opacity: 0;
+  transform: translateY(30px) scale(0.97);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  will-change: opacity, transform;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* === STAGGERED DELAYS FOR MULTIPLE ITEMS === */
+.animate-delay-1 { transition-delay: 0.1s; }
+.animate-delay-2 { transition-delay: 0.2s; }
+.animate-delay-3 { transition-delay: 0.3s; }
+.animate-delay-4 { transition-delay: 0.4s; }
+.animate-delay-5 { transition-delay: 0.5s; }
+.animate-delay-6 { transition-delay: 0.6s; }
+
+/* === Prevent section headings from hiding under the fixed header === */
+section {
+  scroll-margin-top: 80px; /* Adjust based on your header height */
+}
+
+
+
+
