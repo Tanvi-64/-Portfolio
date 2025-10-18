@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Development Process | Tanvi’s Portfolio</title>
+
+  <style>
+    :root {
+      --bg-color: #fff;
+      --snd-bg-color: #d5fdf9;
+      --text-color: #000;
+      --main-color: #007f73;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    .sub-header {
+      text-align: center;
+      background: var(--snd-bg-color);
+      padding: 3rem 1rem 2rem;
+      border-bottom: 3px solid var(--main-color);
+      border-radius: 0 0 20px 20px;
+      
+    }
+
+    .sub-header h2 {
+      font-size: 2.2rem;
+      color: var(--main-color);
+      margin-bottom: 0.5rem;
+      margin-top: 1px;
+    }
+
+    .sub-header p {
+      font-size: 1.1rem;
+      color: var(--text-color);
+      opacity: 0.8;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* Main Section */
+    .details-section {
+      max-width: 950px;
+      margin: 3rem auto;
+      background: var(--snd-bg-color);
+      padding: 2.5rem 3rem;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 127, 115, 0.25);
+      border: 3px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    .details-section:hover {
+      border-color: var(--main-color);
+      transform: scale(1.02);
+    }
+
+    .details-section h3 {
+      color: var(--main-color);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .details-section p {
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+
+    .details-section ul {
+      list-style: disc;
+      margin-left: 2.2rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
+    }
+
+    .details-section li b {
+      color: var(--main-color);
+    }
+
+    /* Back Button */
+    .back-btn {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      background: var(--main-color);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00a48c;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="sub-header">
+    <h2>Development Process</h2>
+    <p>A detailed overview of my workflow, technologies, and best practices for building modern web applications.</p>
+  </header>
+
+  <!-- Main Section -->
+  <main class="details-section">
+    
+    <section class="workflow-section">
+      <h3>Development Workflow</h3>
+      <ul>
+        <li><b>Planning & Analysis</b> – Understanding project requirements, defining features, and creating wireframes or mockups.</li>
+        <li><b>Design & Prototyping</b> – Creating UI/UX layouts with focus on responsive design and user experience.</li>
+        <li><b>Frontend Development</b> – Implementing interactive, responsive UI using <b>HTML, CSS, JavaScript, Bootstrap, React.js</b>.</li>
+        <li><b>Testing & Debugging</b> – Checking functionality, fixing bugs, and ensuring cross-browser/device compatibility.</li>
+        <li><b>Deployment</b> – Hosting applications on platforms like <b>Netlify, Vercel, or Heroku</b> and managing production environment.</li>
+        <li><b>Maintenance & Updates</b> – Adding new features, optimizing performance, and ensuring security.</li>
+      </ul>
+    </section>
+
+    <section class="technologies-section">
+      <h3>Technologies Used</h3>
+      <p>I use a combination of modern tools and frameworks to ensure efficient and scalable development:</p>
+      <ul>
+        <li><b>Frontend:</b> HTML5, CSS3, JavaScript (ES6+), Bootstrap, React.js (Hooks, Components, State Management)</li>
+        <li><b>Tools:</b> Git, GitHub, VS Code, Postman, Chrome DevTools</li>
+        <li><b>AI & Automation:</b> Machine Learning basics, Generative AI for prototyping and productivity</li>
+      </ul>
+    </section>
+
+    <section class="best-practices-section">
+      <h3>Best Practices Followed</h3>
+      <ul>
+        <li>Writing clean, modular, and reusable code.</li>
+        <li>Following responsive design principles for mobile-first UI.</li>
+        <li>Using version control (Git) for collaborative development.</li>
+        <li>Optimizing performance by minimizing code and queries.</li>
+        <li>Implementing security best practices for web applications.</li>
+        <li>Regular testing and debugging to ensure reliability.</li>
+      </ul>
+    </section>
+
+    <!-- Back Button -->
+    <div class="back-btn">
+      <a href="index.html#home" class="btn">← Back to Home</a>
+    </div>
+    
+  </main>
+</body>
+</html>

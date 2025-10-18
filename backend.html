@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BackEnd Development | Tanvi’s Portfolio</title>
+    <style>
+   
+    :root {
+      --bg-color: #fff;
+      --snd-bg-color: #d5fdf9;
+      --text-color: #000;
+      --main-color: #007f73;
+    }
+  body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+ 
+    /* Header Section */
+  
+    .sub-header {
+      text-align: center;
+      background: var(--snd-bg-color);
+      padding: 3rem 1rem 2rem;
+      border-bottom: 3px solid var(--main-color);
+      border-radius: 0 0 20px 20px;
+    }
+
+    .sub-header h2 {
+      font-size: 2.2rem;
+      color: var(--main-color);
+      margin-bottom: 0.3rem;
+      margin-top: 1px;
+    }
+
+    .sub-header p {
+      font-size: 1.1rem;
+      color: var(--text-color);
+      opacity: 0.8;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+   
+    /* Details Section */
+  
+  .details-section {
+  max-width: 1000px;
+  margin: 3rem auto;
+  background: var(--snd-bg-color);
+  padding: 2rem 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 127, 115, 0.2);
+  border: 3px solid transparent; 
+  transition: all 0.3s ease; 
+}
+
+.details-section:hover {
+  border-color: var(--main-color);
+  transform: scale(1.02);
+}
+
+
+    .details-section h3 {
+      color: var(--main-color);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .details-section ul {
+      list-style: disc;
+      margin-left: 2rem;
+      margin-bottom: 2rem;
+      color: var(--text-color);
+      line-height: 1.8;
+    }
+
+    .details-section li b {
+      color: var(--main-color);
+    }
+
+   
+    /* Button Styling */
+  
+    .back-btn {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.8rem;
+      background: var(--main-color);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00a48c;
+      transform: translateY(-3px);
+    }
+  </style>
+
+</head>
+<body>
+  <!-- Header -->
+  <header class="sub-header">
+    <h2>Backend Development</h2>
+    <p>Building robust, secure, and scalable server-side applications and APIs.</p>
+  </header>
+
+  <!-- Main Section -->
+  <main class="details-section">
+    <section class="tech-section">
+      <h3>Technologies & Skills</h3>
+      <ul>
+        <li><b>Python (Django)</b> - REST APIs, Authentication, Database Integration</li>
+        <li><b>Java</b> - Object-Oriented Programming, Servlets, Spring Boot, REST APIs</li>
+        <li><b>C++</b> - Object-Oriented Programming, Data Structures, Algorithms</li>
+      </ul>
+    </section>
+
+    <section class="project-section">
+      <h3>Projects</h3>
+      <ul>
+        <li><b>Blog Platform</b> - Built with Django, supporting user authentication and posts.</li>
+        <li><b>E-commerce Backend</b> - Handles product, order, and payment management.</li>
+      </ul>
+    </section>
+
+    <div class="back-btn">
+      <a href="index.html#service" class="btn">← Back to Skills</a>
+    </div>
+  </main>
+</body>
+</html>
